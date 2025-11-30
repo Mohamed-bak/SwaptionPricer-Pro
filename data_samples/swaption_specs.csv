@@ -1,0 +1,15 @@
+exercise_T0_yr,tenor_yr,freq_per_year,strike_mode,strike_value,notional,option_type
+0.25,5,2,ATM,,10000000,Payer
+0.5,5,2,ATM,,10000000,Payer
+1,5,2,ATM,,10000000,Payer
+2,5,2,ATM,,10000000,Payer
+3,5,2,ATM,,10000000,Payer
+5,5,2,ATM,,10000000,Payer
+7,5,2,ATM,,10000000,Payer
+10,5,2,ATM,,10000000,Payer
+1,10,2,ATM,,10000000,Payer
+2,10,2,ATM,,10000000,Payer
+5,10,2,ATM,,10000000,Payer
+10,10,2,ATM,,10000000,Payer
+2,2,2,FIXE,0.025,10000000,Payer
+5,2,2,FIXE,0.028,10000000,Receiver
